@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: black;
+            color :white;
+        }
+        .gallery{
+            display: flex;/* this convert all images into a single row   /*/
+            flex-wrap: wrap;/* according to screen size adjust a image to our self /*/
+            justify-content: center;/*  all images come into in center /*/
+            gap :30px;/* give a gap /*/
+
+        }
+        .gallery img{
+            width: 100px;
+            height: auto;
+            border-radius: 10px;
+            border: 2px solid yellowgreen;
+            justify-content: space-around;
+            
+        }
+        h1{
+            text-align: center;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            color: yellowgreen;
+        }
+    </style>
+</head>
+<body>
+    <h1>RESPONSIVE GALLARY AAP </h1>
+    <div class="gallery">
+        <img src ="https://cdn.pixabay.com/photo/2025/09/19/07/45/football-9842596_1280.jpg" alt="VOLLEY BALL" >
+        <img src ="https://cdn.pixabay.com/photo/2018/07/18/20/25/channel-3547224__480.jpg" alt="EUROPE" >
+        <img src ="https://cdn.pixabay.com/photo/2019/06/20/10/07/venice-4286696__480.jpg" alt="SHIP" >
+        <img src ="https://cdn.pixabay.com/photo/2021/06/04/15/51/coast-6310250__480.jpg" alt="SEA" >
+        <img src ="https://cdn.pixabay.com/photo/2026/05/12/13/11/13-11-21-365__480.jpg" alt="HONEY BEE" >
+        <img src ="https://cdn.pixabay.com/photo/2022/01/13/14/03/mother-6935341__480.jpg" alt="MOTHER SPEND TIME WITH DAUGHTER" >
+        <img src ="https://cdn.pixabay.com/photo/2025/03/06/12/12/woman-9450756__480.jpg" alt="FASHION" >
+        <img src ="https://cdn.pixabay.com/photo/2017/06/10/16/33/double-exposure-2390185__480.jpg" alt="FASHION 2" >
+    </div>
+</body>
+</html>
